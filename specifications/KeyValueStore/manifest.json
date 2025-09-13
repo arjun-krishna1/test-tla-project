@@ -1,0 +1,76 @@
+{
+  "sources": [],
+  "authors": [
+    "Andrew Helwer",
+    "Murat Demirbas"
+  ],
+  "tags": [],
+  "modules": [
+    {
+      "path": "specifications/KeyValueStore/ClientCentric.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": []
+    },
+    {
+      "path": "specifications/KeyValueStore/KVsnap.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": []
+    },
+    {
+      "path": "specifications/KeyValueStore/KeyValueStore.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": []
+    },
+    {
+      "path": "specifications/KeyValueStore/MCKVS.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/KeyValueStore/MCKVSSafetyLarge.cfg",
+          "runtime": "07:16:00",
+          "mode": "exhaustive search",
+          "result": "success"
+        },
+        {
+          "path": "specifications/KeyValueStore/MCKVSSafetyMedium.cfg",
+          "runtime": "00:04:30",
+          "mode": "exhaustive search",
+          "result": "success"
+        },
+        {
+          "path": "specifications/KeyValueStore/MCKVSSafetySmall.cfg",
+          "runtime": "00:00:40",
+          "mode": "exhaustive search",
+          "result": "success"
+        }
+      ]
+    },
+    {
+      "path": "specifications/KeyValueStore/MCKVsnap.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/KeyValueStore/MCKVsnap.cfg",
+          "runtime": "00:00:50",
+          "mode": "exhaustive search",
+          "result": "success"
+        }
+      ]
+    },
+    {
+      "path": "specifications/KeyValueStore/Util.tla",
+      "communityDependencies": [
+        "Functions"
+      ],
+      "features": [],
+      "models": []
+    }
+  ]
+}

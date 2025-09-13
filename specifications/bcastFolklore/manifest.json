@@ -1,0 +1,24 @@
+{
+  "sources": [],
+  "authors": [
+    "Igor Konnov",
+    "Josef Widder",
+    "Thanh Hai Tran"
+  ],
+  "tags": [],
+  "modules": [
+    {
+      "path": "specifications/bcastFolklore/bcastFolklore.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/bcastFolklore/bcastFolklore.cfg",
+          "runtime": "00:30:00",
+          "mode": "exhaustive search",
+          "result": "success"
+        }
+      ]
+    }
+  ]
+}

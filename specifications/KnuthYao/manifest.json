@@ -1,0 +1,44 @@
+{
+  "sources": [
+    "https://old.reddit.com/r/tlaplus/comments/j06ohw/how_do_you_reason_about_a_probabilistic/g6owlxy/"
+  ],
+  "authors": [
+    "Markus Kuppe",
+    "Ron Pressler"
+  ],
+  "tags": [],
+  "modules": [
+    {
+      "path": "specifications/KnuthYao/KnuthYao.tla",
+      "communityDependencies": [
+        "DyadicRationals"
+      ],
+      "features": [],
+      "models": []
+    },
+    {
+      "path": "specifications/KnuthYao/Prob.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": []
+    },
+    {
+      "path": "specifications/KnuthYao/SimKnuthYao.tla",
+      "communityDependencies": [
+        "CSV",
+        "Functions",
+        "IOUtils",
+        "Statistics"
+      ],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/KnuthYao/SimKnuthYao.cfg",
+          "runtime": "unknown",
+          "mode": "generate",
+          "result": "unknown"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "sources": [],
+  "authors": [
+    "Leslie Lamport"
+  ],
+  "tags": [
+    "beginner"
+  ],
+  "modules": [
+    {
+      "path": "specifications/Prisoners/MCPrisoners.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": []
+    },
+    {
+      "path": "specifications/Prisoners/Prisoners.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/Prisoners/Prisoners.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 214,
+          "totalStates": 860,
+          "stateDepth": 14
+        }
+      ]
+    }
+  ]
+}

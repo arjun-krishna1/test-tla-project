@@ -1,0 +1,33 @@
+{
+  "sources": [],
+  "authors": [
+    "Markus Kuppe"
+  ],
+  "tags": [],
+  "modules": [
+    {
+      "path": "specifications/TLC/TLCMC.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": []
+    },
+    {
+      "path": "specifications/TLC/TestGraphs.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/TLC/TestGraphs.cfg",
+          "runtime": "00:00:05",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 2790,
+          "totalStates": 2990,
+          "stateDepth": 52
+        }
+      ]
+    }
+  ]
+}

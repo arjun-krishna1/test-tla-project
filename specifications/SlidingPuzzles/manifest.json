@@ -1,0 +1,22 @@
+{
+  "sources": [],
+  "authors": [
+    "Mariusz Ryndzionek"
+  ],
+  "tags": [],
+  "modules": [
+    {
+      "path": "specifications/SlidingPuzzles/SlidingPuzzles.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/SlidingPuzzles/SlidingPuzzles.cfg",
+          "runtime": "00:00:05",
+          "mode": "exhaustive search",
+          "result": "safety failure"
+        }
+      ]
+    }
+  ]
+}

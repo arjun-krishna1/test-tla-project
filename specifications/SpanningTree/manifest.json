@@ -1,0 +1,60 @@
+{
+  "sources": [],
+  "authors": [
+    "Leslie Lamport"
+  ],
+  "tags": [],
+  "modules": [
+    {
+      "path": "specifications/SpanningTree/SpanTree.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/SpanningTree/SpanTree.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 1236,
+          "totalStates": 10278,
+          "stateDepth": 6
+        }
+      ]
+    },
+    {
+      "path": "specifications/SpanningTree/SpanTreeRandom.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/SpanningTree/SpanTreeRandom.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success"
+        }
+      ]
+    },
+    {
+      "path": "specifications/SpanningTree/SpanTreeTest.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/SpanningTree/SpanTreeTest4Nodes.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 3984,
+          "totalStates": 21784,
+          "stateDepth": 4
+        },
+        {
+          "path": "specifications/SpanningTree/SpanTreeTest5Nodes.cfg",
+          "runtime": "unknown",
+          "mode": "exhaustive search",
+          "result": "unknown"
+        }
+      ]
+    }
+  ]
+}

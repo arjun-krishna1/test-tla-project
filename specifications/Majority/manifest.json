@@ -1,0 +1,42 @@
+{
+  "sources": [],
+  "authors": [
+    "Stephan Merz"
+  ],
+  "tags": [
+    "beginner"
+  ],
+  "modules": [
+    {
+      "path": "specifications/Majority/MCMajority.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/Majority/MCMajority.cfg",
+          "runtime": "00:00:05",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 2733,
+          "totalStates": 3459,
+          "stateDepth": 6
+        }
+      ]
+    },
+    {
+      "path": "specifications/Majority/Majority.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": []
+    },
+    {
+      "path": "specifications/Majority/MajorityProof.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [],
+      "proof": {
+        "runtime": "00:00:01"
+      }
+    }
+  ]
+}

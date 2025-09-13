@@ -1,0 +1,98 @@
+{
+  "sources": [
+    "Dijkstra's termination detection algorithm for ring topologies"
+  ],
+  "authors": [
+    "Stephan Merz"
+  ],
+  "tags": [
+    "ewd"
+  ],
+  "modules": [
+    {
+      "path": "specifications/ewd840/EWD840.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/ewd840/EWD840.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 302,
+          "totalStates": 2001,
+          "stateDepth": 10
+        }
+      ]
+    },
+    {
+      "path": "specifications/ewd840/EWD840_anim.tla",
+      "communityDependencies": [
+        "SVG"
+      ],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/ewd840/EWD840_anim.cfg",
+          "runtime": "00:00:01",
+          "mode": {
+            "simulate": {
+              "traceCount": 100
+            }
+          },
+          "result": "safety failure"
+        }
+      ]
+    },
+    {
+      "path": "specifications/ewd840/EWD840_json.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/ewd840/EWD840_json.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 1566,
+          "totalStates": 15986,
+          "stateDepth": 12
+        }
+      ]
+    },
+    {
+      "path": "specifications/ewd840/EWD840_proof.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [],
+      "proof": {
+        "runtime": "00:00:10"
+      }
+    },
+    {
+      "path": "specifications/ewd840/SyncTerminationDetection.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/ewd840/SyncTerminationDetection.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 129,
+          "totalStates": 3722,
+          "stateDepth": 1
+        }
+      ]
+    },
+    {
+      "path": "specifications/ewd840/SyncTerminationDetection_proof.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [],
+      "proof": {
+        "runtime": "00:00:01"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "sources": [],
+  "authors": [
+    "Leslie Lamport",
+    "Stephan Merz"
+  ],
+  "tags": [],
+  "modules": [
+    {
+      "path": "specifications/TwoPhase/Alternate.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": []
+    },
+    {
+      "path": "specifications/TwoPhase/MCTwoPhase.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/TwoPhase/MCTwoPhase.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 4,
+          "totalStates": 5,
+          "stateDepth": 4
+        }
+      ]
+    },
+    {
+      "path": "specifications/TwoPhase/TwoPhase.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [],
+      "proof": {
+        "runtime": "00:00:01"
+      }
+    }
+  ]
+}

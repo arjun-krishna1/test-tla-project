@@ -1,0 +1,91 @@
+{
+  "sources": [
+    "http://lamport.azurewebsites.net/pubs/pubs.html#web-byzpaxos",
+    "http://lamport.azurewebsites.net/pubs/web-byzpaxos.pdf",
+    "http://lamport.azurewebsites.net/tla/byzpaxos.html"
+  ],
+  "authors": [
+    "Leslie Lamport"
+  ],
+  "tags": [],
+  "modules": [
+    {
+      "path": "specifications/byzpaxos/BPConProof.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": [
+        {
+          "path": "specifications/byzpaxos/BPConProof.cfg",
+          "runtime": "unknown",
+          "mode": "exhaustive search",
+          "result": "unknown"
+        }
+      ],
+      "proof": {
+        "runtime": "00:10:00"
+      }
+    },
+    {
+      "path": "specifications/byzpaxos/Consensus.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": [
+        {
+          "path": "specifications/byzpaxos/Consensus.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 4,
+          "totalStates": 4,
+          "stateDepth": 2
+        }
+      ],
+      "proof": {
+        "runtime": "00:00:01"
+      }
+    },
+    {
+      "path": "specifications/byzpaxos/PConProof.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": [
+        {
+          "path": "specifications/byzpaxos/PConProof.cfg",
+          "runtime": "00:06:00",
+          "mode": "exhaustive search",
+          "result": "success"
+        }
+      ],
+      "proof": {
+        "runtime": "00:00:01"
+      }
+    },
+    {
+      "path": "specifications/byzpaxos/VoteProof.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": [
+        {
+          "path": "specifications/byzpaxos/VoteProof.cfg",
+          "runtime": "00:00:05",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 6962,
+          "totalStates": 318877,
+          "stateDepth": 15
+        }
+      ],
+      "proof": {
+        "runtime": "00:00:45"
+      }
+    }
+  ]
+}

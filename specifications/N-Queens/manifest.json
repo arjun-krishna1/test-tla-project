@@ -1,0 +1,65 @@
+{
+  "sources": [],
+  "authors": [
+    "Stephan Merz"
+  ],
+  "tags": [
+    "beginner"
+  ],
+  "modules": [
+    {
+      "path": "specifications/N-Queens/Queens.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": []
+    },
+    {
+      "path": "specifications/N-Queens/Queens.toolbox/FourQueens/MC.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/N-Queens/Queens.toolbox/FourQueens/MC.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "safety failure"
+        }
+      ]
+    },
+    {
+      "path": "specifications/N-Queens/Queens.toolbox/FourQueens/Queens.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": []
+    },
+    {
+      "path": "specifications/N-Queens/QueensPluscal.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": []
+    },
+    {
+      "path": "specifications/N-Queens/QueensPluscal.toolbox/FourQueens/MC.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/N-Queens/QueensPluscal.toolbox/FourQueens/MC.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "safety failure"
+        }
+      ]
+    },
+    {
+      "path": "specifications/N-Queens/QueensPluscal.toolbox/FourQueens/QueensPluscal.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": []
+    }
+  ]
+}

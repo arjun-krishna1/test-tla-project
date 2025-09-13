@@ -1,0 +1,78 @@
+{
+  "sources": [
+    "http://hdl.handle.net/2268.2/23374"
+  ],
+  "authors": [
+    "Jarod Differdange"
+  ],
+  "tags": [],
+  "modules": [
+    {
+      "path": "specifications/locks_auxiliary_vars/Lock.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": [
+        {
+          "path": "specifications/locks_auxiliary_vars/Lock.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 12,
+          "totalStates": 21,
+          "stateDepth": 5
+        }
+      ],
+      "proof": {
+        "runtime": "00:00:01"
+      }
+    },
+    {
+      "path": "specifications/locks_auxiliary_vars/LockHS.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": [
+        {
+          "path": "specifications/locks_auxiliary_vars/LockHS.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 28,
+          "totalStates": 41,
+          "stateDepth": 10
+        }
+      ],
+      "proof": {
+        "runtime": "00:00:30"
+      }
+    },
+    {
+      "path": "specifications/locks_auxiliary_vars/Peterson.tla",
+      "communityDependencies": [],
+      "features": [
+        "pluscal"
+      ],
+      "models": [
+        {
+          "path": "specifications/locks_auxiliary_vars/Peterson.cfg",
+          "runtime": "00:00:01",
+          "mode": "exhaustive search",
+          "result": "success",
+          "distinctStates": 42,
+          "totalStates": 77,
+          "stateDepth": 11
+        }
+      ],
+      "proof": {
+        "runtime": "00:00:30"
+      }
+    },
+    {
+      "path": "specifications/locks_auxiliary_vars/Stuttering.tla",
+      "communityDependencies": [],
+      "features": [],
+      "models": []
+    }
+  ]
+}
